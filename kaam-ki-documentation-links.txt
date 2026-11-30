@@ -1,0 +1,1 @@
+For the definition of network request waterfalls: https://developer.mozilla.org/en-US/blog/optimize-web-performance/

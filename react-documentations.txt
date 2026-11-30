@@ -1,0 +1,6 @@
+Recommended by react.dev sandboxes that support React:
+https://codesandbox.io/p/sandbox/new?file=%2Fsrc%2FApp.js
+https://stackblitz.com/fork/react
+https://codepen.io/pen?template=QWYVwWN
+
+React Router: https://reactrouter.com/
