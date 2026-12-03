@@ -240,3 +240,5 @@ Babel: https://babeljs.io/
 Web console in Firefox: https://firefox-source-docs.mozilla.org/devtools-user/web_console/index.html (Recommended by MDN)
 
 Laravel Mix: https://laravel-mix.com/ (Recommended by laravel.com)
+
+Scrimba: https://scrimba.com/ (MDN ka learning partner)
