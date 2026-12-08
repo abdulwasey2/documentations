@@ -242,3 +242,12 @@ Web console in Firefox: https://firefox-source-docs.mozilla.org/devtools-user/we
 Laravel Mix: https://laravel-mix.com/ (Recommended by laravel.com)
 
 Scrimba: https://scrimba.com/ (MDN ka learning partner)
+Visual Studio Code / VS Code: https://code.visualstudio.com/docs
+
+jQuery: https://learn.jquery.com/ AND https://api.jquery.com/
+
+Official Windows: https://support.microsoft.com/en-us/windows/ (Recommended by MDN)
+
+Official Mac User Guide: https://support.apple.com/guide/mac-help/welcome/mac (Recommended by MDN)
+
+Official Ubuntu Guide: https://help.ubuntu.com/ (Recommended by MDN)
